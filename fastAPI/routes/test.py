@@ -16,4 +16,8 @@ def show_det():
         "is_married":False
     }
 
+@router.get("/variable/{value}")
+async def dispaly_variable(value):
+    return {"entered value":{value}}
+
 
